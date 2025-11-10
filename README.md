@@ -144,7 +144,7 @@ This project is open-source. Modify and adapt freely.
 
 ### 👨‍💻 Author
 
-Ashsih Kumar
-Aryan Jha
-Aryaa Sharma
+Ashish Kumar<br>
+Aryan Jha<br>
+Aryaa Sharma<br>
 Baladitya Khantwal
