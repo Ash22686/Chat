@@ -1,0 +1,47 @@
+/* General Layout */
+body {
+    background-color: var(--background-color);
+}
+
+.chat-container {
+    display: grid;
+    grid-template-columns: 280px 1fr; /* Sidebar and main chat area */
+    gap: 1.5rem;
+    height: calc(100vh - 120px);
+    max-width: 1200px;
+    margin-top: 2rem;
+}
+
+.chat-area {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--card-border-color);
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    background-color: var(--card-background-color);
+}
+
+.message-list {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding-right: 1rem; /* space for scrollbar */
+}
+
+/* Custom card style for control panel */
+.card {
+    padding: 1.5rem;
+    background-color: var(--card-background-color);
+    border-radius: var(--border-radius);
+    border: 1px solid var(--card-border-color);
+    height: 100%;
+}
+
+/* Minor adjustments for Pico.css */
+body > header {
+    padding: 1rem 0;
+    margin-bottom: 0;
+}
+
+select, input, button {
+    margin-bottom: 0.75rem !important;
+}
